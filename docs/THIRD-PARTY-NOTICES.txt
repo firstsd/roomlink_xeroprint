@@ -1,0 +1,23 @@
+RoomLink bundles the following third-party components. Their licenses and notices
+are preserved in the adjacent licenses directory.
+
+.NET Runtime, Windows Desktop Runtime, ASP.NET Core, SignalR, Microsoft.Data.Sqlite,
+Microsoft.Extensions.*, and associated Microsoft libraries:
+  Copyright (c) .NET Foundation and Contributors and/or Microsoft Corporation.
+  MIT license; see the .NET, Windows Desktop and ASP.NET Core license files.
+  Additional bundled component notices: licenses/dotnet-ThirdPartyNotices.txt.
+  https://github.com/dotnet/runtime
+  https://github.com/dotnet/wpf
+  https://github.com/dotnet/winforms
+  https://github.com/dotnet/aspnetcore
+  https://github.com/dotnet/efcore
+
+SQLitePCLRaw 2.1.13 (core, provider, bundle and native library packaging):
+  Copyright 2014-2024 SourceGear, LLC.
+  Apache License, Version 2.0; see licenses/SQLitePCLRaw-Apache-2.0.txt.
+  https://github.com/ericsink/SQLitePCL.raw
+
+SQLite native database engine:
+  Public domain. https://www.sqlite.org/copyright.html
+
+No third-party component has been modified for this application.

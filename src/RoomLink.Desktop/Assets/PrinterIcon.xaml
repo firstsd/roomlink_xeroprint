@@ -1,0 +1,34 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <DrawingImage x:Key="PrinterIcon">
+    <DrawingImage.Drawing>
+      <DrawingGroup>
+        <GeometryDrawing Brush="#2563EB">
+          <GeometryDrawing.Geometry><RectangleGeometry Rect="0,0,64,64" RadiusX="14" RadiusY="14"/></GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="#FFFFFF">
+          <GeometryDrawing.Geometry><RectangleGeometry Rect="19,9,26,22" RadiusX="2" RadiusY="2"/></GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Geometry="M24,15 H40 M24,20 H36">
+          <GeometryDrawing.Pen><Pen Brush="#A9C6FF" Thickness="2" StartLineCap="Round" EndLineCap="Round"/></GeometryDrawing.Pen>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="#FFFFFF">
+          <GeometryDrawing.Geometry><RectangleGeometry Rect="9,24,46,25" RadiusX="5" RadiusY="5"/></GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="#143FA0">
+          <GeometryDrawing.Geometry><RectangleGeometry Rect="16,37,32,9" RadiusX="2" RadiusY="2"/></GeometryDrawing.Geometry>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="#FFFFFF">
+          <GeometryDrawing.Geometry><RectangleGeometry Rect="19,40,26,16" RadiusX="1" RadiusY="1"/></GeometryDrawing.Geometry>
+          <GeometryDrawing.Pen><Pen Brush="#2563EB" Thickness="2"/></GeometryDrawing.Pen>
+        </GeometryDrawing>
+        <GeometryDrawing Geometry="M24,46 H40 M24,50 H36">
+          <GeometryDrawing.Pen><Pen Brush="#A9C6FF" Thickness="2" StartLineCap="Round" EndLineCap="Round"/></GeometryDrawing.Pen>
+        </GeometryDrawing>
+        <GeometryDrawing Brush="#10B981">
+          <GeometryDrawing.Geometry><EllipseGeometry Center="47,31" RadiusX="2.5" RadiusY="2.5"/></GeometryDrawing.Geometry>
+        </GeometryDrawing>
+      </DrawingGroup>
+    </DrawingImage.Drawing>
+  </DrawingImage>
+</ResourceDictionary>
