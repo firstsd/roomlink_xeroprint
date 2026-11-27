@@ -5,10 +5,16 @@ Built with C#/.NET 10, WPF, SignalR and SQLite. Runs on the office LAN and saves
 
 ## Run on Windows
 
-Extract `artifacts/RoomLink-win-x64.zip`, then launch `RoomLink.exe` inside the extracted
-folder. The runtime is bundled. Choose a different room on each computer. The first PC
-starts today's group; the others refresh and join. See [Windows setup](docs/README-WINDOWS.txt)
-for firewall, daily groups, backup and room replacement instructions.
+Open the latest successful run for `main` and download **RoomLink-win-x64** from its
+**Artifacts** section. Sign in to GitHub to download it. [Build and test runs](https://github.com/firstsd/roomlink_xeroprint/actions/workflows/build.yml)
+
+Extract the download, then extract the `RoomLink-win-x64.zip` inside. Launch
+`RoomLink.exe` from the extracted folder. The runtime is bundled.
+[Монгол хэлээр татах, турших заавар](docs/README-WINDOWS-MN.txt)
+
+Choose a different room on each computer. The first PC starts today's group and the
+others refresh and join. The setup guide also covers firewall settings, backups, and
+room replacement. [Windows setup](docs/README-WINDOWS.txt)
 
 Give each room a name during setup (for example, Front desk, Canon printing, Finishing).
 Change it later in Settings or the `RoomName` field in `%LOCALAPPDATA%\RoomLink\settings.json`.
